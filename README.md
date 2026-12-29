@@ -279,6 +279,7 @@ data-dependent
 | **Scenario-based Probing and Steering Cultural Values in Large Language Models--Extended Version** | Residual Stream | Probing | Vector Arithmetic | ArXiv | 2026 | [Link](https://arxiv.org/abs/2606.11399) |
 | **"Many Are My Names": The Anatomy of the Assistant and Its Personas via Sparse Autoencoders** | SAE Feature | Magnitude Analysis | Vector Arithmetic | ArXiv | 2026 | [Link](https://arxiv.org/abs/2608.07852) |
 | **Controllable Affective Generation via Latent Vector Steering** | Residual Stream | Causal Attribution | Vector Arithmetic | ArXiv | 2026 | [Link](https://arxiv.org/abs/2608.25569) |
+| **Persona Dosing: Calibrated Activation Steering for Graded Trait Control** | Residual Stream | - | Vector Arithmetic | ArXiv | 2026 | [Link](https://arxiv.org/abs/2609.36388) |
 
 
 
